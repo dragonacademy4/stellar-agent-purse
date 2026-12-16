@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+.purse/
+.purse-demo/
+*.key
+*.secret
+keys.json
+*.log

@@ -1,0 +1,9 @@
+{
+  "allowlist": ["GREPLACE_WITH_DESTINATION_ACCOUNT_ID"],
+  "requireMemo": true,
+  "approvalAboveCap": true,
+  "assets": {
+    "XLM": { "perPaymentCap": "50", "dailyCap": "100" },
+    "AGENTUSD:GREPLACE_WITH_ISSUER_ACCOUNT_ID": { "perPaymentCap": "20", "dailyCap": "50" }
+  }
+}
